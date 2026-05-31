@@ -1,0 +1,18 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#80000000"
+    android:gravity="center"
+    android:clickable="true"
+    android:id="@+id/dialogRootView">
+
+    <ImageView
+        android:id="@+id/enlargedQrCodeImageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:scaleType="centerInside"
+        android:background="#FFFFFF"
+        android:elevation="20dp" />
+
+</RelativeLayout>

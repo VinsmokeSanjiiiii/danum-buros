@@ -1,0 +1,14 @@
+<resources>
+
+    <string-array name="items_array">
+        <item>AQUA GRANDIYA WATER REFILLING STATION - PUROK 6  San Roque</item>
+        <item>MANGAHAS WATER REFILLING STATION - PAG-ASA  San Roque</item>
+        <item>PURE ACCESS PURIFIED DRINKING WATER  REFILLING STATION - PUROK 1A  San Roque</item>
+        <item>AQUA ZIV WATER STATION - MAPAYA</item>
+        <item>TWINKLE STAR WATER REFILLING STATION PUROK 6  San Roque</item>
+        <item>PAWICAN WATER REFILLING STATION  - PAWICAN</item>
+    </string-array>
+
+    <string name="app_name">DanumBuros</string>
+
+</resources>

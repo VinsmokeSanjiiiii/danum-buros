@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "763207816814",
+    "firebase_url": "https://danumburos-default-rtdb.firebaseio.com",
+    "project_id": "danumburos",
+    "storage_bucket": "danumburos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:763207816814:android:87767b8f34f3279e08787f",
+        "android_client_info": {
+          "package_name": "com.example.danumburos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkXztD4jwFWDYYWynaTJCiyyOE5qYFCxM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
